@@ -1,0 +1,46 @@
+movie_id,title,genre,rating_usia,duration_min
+M001,Kung Fu Panda 4,"Animation, Action",SU,94
+M002,Dune: Part Two,"Action, Adventure",R13,166
+M003,Godzilla x Kong: The New Empire,"Action, Adventure",R13,115
+M004,Exhuma,"Horror, Mystery",D17,134
+M005,Siksa Kubur,Horror,D17,117
+M006,Badarawuhi di Desa Penari,Horror,D17,122
+M007,Civil War,"Action, Sci-Fi",D17,109
+M008,Kingdom of the Planet of the Apes,"Action, Sci-Fi",R13,145
+M009,Furiosa: A Mad Max Saga,"Action, Adventure",D17,148
+M010,Inside Out 2,"Animation, Adventure",SU,96
+M011,Deadpool & Wolverine,"Action, Comedy",D17,127
+M012,Despicable Me 4,"Animation, Comedy",SU,94
+M013,A Quiet Place: Day One,"Horror, Sci-Fi",R13,99
+M014,Twisters,"Action, Adventure",R13,122
+M015,Alien: Romulus,"Horror, Sci-Fi",D17,119
+M016,Joker: Folie à Deux,"Crime, Drama",D17,138
+M017,Gladiator II,"Action, Adventure",D17,148
+M018,Moana 2,"Animation, Adventure",SU,100
+M019,Spider-Man: Beyond the Spider-Verse,"Animation, Action",SU,140
+M020,The Batman Part II,"Action, Crime",D17,165
+M021,The Super Mario Bros. Movie 2,"Animation, Adventure",SU,95
+M022,Minecraft: The Movie,"Adventure, Fantasy",SU,105
+M023,Zootopia 2,"Animation, Comedy",SU,108
+M024,Avatar: Fire and Ash,"Action, Sci-Fi",R13,180
+M025,Avengers: Doomsday,"Action, Adventure",R13,150
+M026,Fantastic Four: First Steps,"Action, Adventure",R13,135
+M027,Superman,"Action, Sci-Fi",R13,140
+M028,Mufasa: The Lion King,"Animation, Adventure",SU,110
+M029,Sonic the Hedgehog 3,"Action, Adventure",SU,115
+M030,Nosferatu,"Horror, Fantasy",D17,125
+M031,Paddington in Peru,"Adventure, Comedy",SU,100
+M032,Wicked,"Fantasy, Musical",SU,160
+M033,Kraven the Hunter,"Action, Adventure",D17,120
+M034,The Karate Kid,"Action, Drama",R13,130
+M035,Snow White,"Fantasy, Musical",SU,110
+M036,Elio,"Animation, Sci-Fi",SU,105
+M037,Thunderbolts*,"Action, Adventure",R13,135
+M038,Captain America: Brave New World,"Action, Thriller",R13,140
+M039,How to Train Your Dragon (Live Action),"Action, Adventure",SU,120
+M040,Mission: Impossible - Dead Reckoning Part Two,"Action, Thriller",R13,155
+M041,F1,"Action, Drama",R13,130
+M042,TRON: Ares,"Action, Sci-Fi",R13,125
+M043,The Conjuring: Last Rites,Horror,D17,115
+M044,Final Destination: Bloodlines,Horror,D17,105
+M045,Saw XI,Horror,D17,110

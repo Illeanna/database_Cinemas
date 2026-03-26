@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Cinema {
+  cinema_id   String   @id // Ganti jadi String karena isinya ada huruf 'C'
+  cinema_name String
+  city        String
+  address     String
+  studios     Studio[]
+}
+
+model Movies {
+  movie_id     String      @id // Ganti jadi String (misal M001)
+  title        String
+  genre        String      
+  rating_usia  String
+  duration_min Int
+  schedules    Schedules[]
+}
+
+model Studio {
+  studio_id      String      @id
+  cinema_id      String
+  studio_name    String
+  total_capacity Int
+  screen_type    String
+  cinema         Cinema      @relation(fields: [cinema_id], references: [cinema_id])
+  schedules      Schedules[]
+}
+
+model Schedules {
+  schedule_id String    @id
+  movie_id    String
+  studio_id   String
+  show_date   String
+  start_time  String
+  price       Float
+  status      String
+  movie       Movies    @relation(fields: [movie_id], references: [movie_id])
+  studio      Studio    @relation(fields: [studio_id], references: [studio_id])
+  tikets      Tiket[]
+}
+
+model Tiket {
+  tiket_id    String    @id // Kalau di CSV id tiketnya pake huruf juga, pake String
+  schedule_id String
+  movie_id    String
+  studio_id   String
+  show_date   String
+  start_time  String
+  price       Float
+  status      String
+  schedule    Schedules @relation(fields: [schedule_id], references: [schedule_id])
+}
